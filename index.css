@@ -1,0 +1,334 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+/* glovel resourse */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    font-family: "Inter", sans-serif;
+    color:white;
+}
+nav{
+    max-width: 1440px;
+    width: 1060px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 57px;
+    
+}
+nav ,ul{
+    display: flex;
+    gap:47px;
+    align-items: center;
+       
+
+}
+nav >.fitness{
+    color:#E6533C;
+    font-size: 2.25rem;
+    font-style: italic;
+}
+nav>ul{
+    border: #807c7b64 solid 1px;
+    border-radius: 20px;
+    padding: 8px 15px;
+}
+nav>span{
+    /* display: none; */
+    margin-right:5px;
+}
+nav ul>.red{
+    background-color:#E6533C;
+    padding: 8px 20px;
+    border-radius: 15px;
+}
+nav>ul,a{
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    
+}
+/* banner-section */
+.banner-container{
+    max-width: 1440px;
+    width: 1060px;
+    display: flex;
+    justify-content: space-between;
+    margin:95px auto;
+    gap: 87px;
+    align-content: center;
+    align-items: center;
+    position:relative;
+}
+.banner ,.description h1{
+    font-size: 4.8rem;
+    margin-bottom: 28px;
+}
+.banner ,.description p{
+    color: rgba(255, 255, 255, 0.37);
+    margin-bottom: 28px;
+}
+.bright-btn{
+    background-color: #E6533C;
+    padding: 12px 45px;
+    color: white;
+    border-radius: 42px;
+}
+.dark-btn{
+    padding: 12px 45px;
+    border-radius: 42px;
+    background-color: black;
+    color: white;
+    border:1px solid rgba(255, 255, 255, 0.233);
+    
+}
+.fucos{
+    background-color: rgba(52, 48, 48, 0.663);
+    width: 193px;
+    height: 98px;
+    padding: 20px 15px;
+    position: absolute;
+    top:190px;
+    right:-120px;
+    border-radius:12px;
+    
+   
+}
+.fucos2{
+    background-color: rgba(52, 48, 48, 0.663);
+    width: 193px;
+    height: 98px;
+    padding: 20px 15px;
+    position: absolute;
+    bottom: -220px;
+    right:290px;
+    display:flex;
+    border-radius:12px;
+    align-items: center;
+    
+   
+}
+.golla{
+    background-color:#E6533C;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    
+}
+
+/* habit-section */
+.habit-section{
+    max-width: 1440px;
+    width: 1060px;
+    margin: 0 auto;
+}
+.habit-details{
+    text-align: center;
+    margin-top: 90px;
+    margin-bottom: 58px;
+    
+}
+.habit-details h1{
+    margin-bottom: 14px;
+    font-size: 3rem;
+}
+.habit-details p{
+    color: rgba(255, 255, 255, 0.37);  
+}
+.habit-card{
+    display: flex;
+    text-align: center;
+    gap:40px;
+    
+}
+.habit-card ,.card img{
+    border-radius: 50%;
+    margin-bottom: 30px;
+
+}
+.card h1{
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  
+}
+.card p{
+    font-size: .875rem;
+    line-height: 18px;
+    color: rgba(255, 255, 255, 0.37)
+}
+
+
+/* run-section */
+.run-section{
+    max-width: 1440px;
+    width: 1060px;
+    margin: 0 auto;
+}
+.run-container{
+    display: flex;
+    background-color: rgba(187, 187, 187, 0.374);
+    gap:165px;
+    margin-top: 100;
+}
+.run-details{
+    padding: 40px 54px;
+    align-content: center;
+
+}
+.run-details h1{
+    margin-bottom: 14px;
+    font-size: 3rem;
+   
+}
+.run-details p{
+    font-size: .875rem;
+    line-height: 18px;
+    color: rgba(255, 255, 255, 0.37) ;
+    margin-bottom: 14px;
+}
+.run-img img{
+    width: 366px;
+    height: 312px; 
+    border-radius:28px;
+    padding: 20px;
+}
+/* Training-section */
+
+.grid-img{
+    display: grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(3,200px)
+}
+
+.box-1{
+  grid-column:span 1;
+  grid-row: span 1;
+}
+.box-2{
+    grid-column: span 2;
+    grid-row: span 1;
+}
+
+/* Responsive-design */
+
+/* for normal device */
+@media screen and (max-width:400px) {
+    
+    
+    nav >.fitness{
+        color:#E6533C;
+        font-size: 1.25rem;
+        font-style: italic;
+        margin-left:20px;
+    }
+    ul{
+        display: none;
+    }
+    nav span{
+        display:flex;
+    }
+
+    .banner-container{
+        max-width: 1440px;
+        width: 1060px;
+        display:grid;
+        flex-direction: column;
+        /* margin:95px auto; */
+        gap: 87px;
+        /* align-content: center; */
+        /* align-items: center; */
+        position:relative;
+    }
+
+    .banner ,.description h1{
+        font-size: 1.2rem;
+        margin-left: 40px;
+        
+    }
+    .banner ,.description p{
+        color: rgba(255, 255, 255, 0.37);
+        margin-bottom: 28px;
+        width: 400px;
+        text-align: center;
+
+    }
+   .description{
+        display: grid;
+        flex-direction: column;
+    }
+    .banner-img{
+    margin-left:15px;
+    }
+    .fucos ,.fucos2{
+     display: none;
+   
+     }
+     .habit-details{
+        padding: 5px 5px;
+        text-align: left;
+    }
+    .habit-details h1{
+        margin-bottom: 4px;
+        font-size: 2rem;
+        margin-left: 30px;
+    }
+    .habit-details p{
+        color: rgba(255, 255, 255, 0.37);  
+        width: 400px;
+        text-align: center;
+        
+    }
+    .habit-card{
+        display:grid;
+        flex-direction: column;
+        justify-content:left;
+        margin-left:80px;
+        
+    }
+    .card h1{
+        font-size:1.5rem;
+        font-weight: 600;
+        margin-bottom: 6px;
+        
+      }
+      .card p{
+          font-size: 1rem;
+          color: rgba(255, 255, 255, 0.37);
+          width: 200px;
+          
+          
+      }
+      
+      .run-container{
+        display:grid;
+        grid-template-columns: repeat(1,1fr);
+        background-color: rgba(187, 187, 187, 0.374);
+        gap:2px;
+    }
+    .run-details h1{
+        margin-bottom: 14px;
+        font-size: 2rem;
+        margin-left: 50px;
+       
+    }
+    .run-details p{
+        font-size: .875rem;
+        color: rgba(255, 255, 255, 0.37) ;
+        width: 300px;
+        margin-bottom: 14px;
+    }
+    .bright-btn{
+        margin-left: 60px;
+        margin-top: 10px;
+    }
+    .run-img img{
+        width: 366px;
+        height: 312px; 
+        border-radius:28px;
+        padding: 20px;
+    }
